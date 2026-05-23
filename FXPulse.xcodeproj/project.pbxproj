@@ -1,0 +1,442 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		042FE0CA2D189B78D6416C4D /* Money.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCC365FC3F20FD8287C55A61 /* Money.swift */; };
+		06ADFD0DB01A74104CA90114 /* FXPulseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0F8FDAA1432A92C2A7A67E /* FXPulseApp.swift */; };
+		2F0B52255C0C842D6A5A5920 /* RatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB2290A54A1B7F6FD5864FC9 /* RatesView.swift */; };
+		3544ADE6131F8351C14886FD /* RatesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5672B9175F047F3C11DD5D82 /* RatesService.swift */; };
+		475134A6AA0BD73ACE985116 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8B45B46BEB0E87682659F188 /* Assets.xcassets */; };
+		576D6128F01ECA9789AAF18E /* FXPulseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D10A5C26383B3ECDDB540516 /* FXPulseTests.swift */; };
+		CA5181724BE96B93E16450F0 /* FintechTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B973E569112F1DE3C4FF5ACA /* FintechTheme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9E0B2198D00C27F601434C5B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1E332579F8A50DFF0FBF3C80 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0596CCCE4CDDB0BBDA1A3927;
+			remoteInfo = FXPulse;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		5672B9175F047F3C11DD5D82 /* RatesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatesService.swift; sourceTree = "<group>"; };
+		7CD1F3FD55ABB0BB6BB9A9F3 /* FXPulseTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FXPulseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B45B46BEB0E87682659F188 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B973E569112F1DE3C4FF5ACA /* FintechTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FintechTheme.swift; sourceTree = "<group>"; };
+		D10A5C26383B3ECDDB540516 /* FXPulseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FXPulseTests.swift; sourceTree = "<group>"; };
+		D1EBD2218B6F253475B66945 /* FXPulse.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FXPulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DCC365FC3F20FD8287C55A61 /* Money.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Money.swift; sourceTree = "<group>"; };
+		EE0F8FDAA1432A92C2A7A67E /* FXPulseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FXPulseApp.swift; sourceTree = "<group>"; };
+		FB2290A54A1B7F6FD5864FC9 /* RatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatesView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3246F6DDAF2EBFE6A072055B /* FXPulseTests */ = {
+			isa = PBXGroup;
+			children = (
+				D10A5C26383B3ECDDB540516 /* FXPulseTests.swift */,
+			);
+			path = FXPulseTests;
+			sourceTree = "<group>";
+		};
+		33639E3CF731DA19A82DC938 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FB2290A54A1B7F6FD5864FC9 /* RatesView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4562CD3C6896EA8A8BCA968F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D1EBD2218B6F253475B66945 /* FXPulse.app */,
+				7CD1F3FD55ABB0BB6BB9A9F3 /* FXPulseTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		56C278E76FE616DF2D4DC25E /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				5672B9175F047F3C11DD5D82 /* RatesService.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		6E47ABFAA886CB0A3792A8EA = {
+			isa = PBXGroup;
+			children = (
+				A8740194B4784F2C8A2E6DC3 /* FXPulse */,
+				3246F6DDAF2EBFE6A072055B /* FXPulseTests */,
+				4562CD3C6896EA8A8BCA968F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A8740194B4784F2C8A2E6DC3 /* FXPulse */ = {
+			isa = PBXGroup;
+			children = (
+				8B45B46BEB0E87682659F188 /* Assets.xcassets */,
+				B973E569112F1DE3C4FF5ACA /* FintechTheme.swift */,
+				EE0F8FDAA1432A92C2A7A67E /* FXPulseApp.swift */,
+				DCC365FC3F20FD8287C55A61 /* Money.swift */,
+				56C278E76FE616DF2D4DC25E /* Networking */,
+				33639E3CF731DA19A82DC938 /* Views */,
+			);
+			path = FXPulse;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0596CCCE4CDDB0BBDA1A3927 /* FXPulse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 598CF283BCFFBDC465C20D3F /* Build configuration list for PBXNativeTarget "FXPulse" */;
+			buildPhases = (
+				1A0E6D3AC4FBF81487312811 /* Sources */,
+				D741AB670B899CEF197DE2D8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FXPulse;
+			packageProductDependencies = (
+			);
+			productName = FXPulse;
+			productReference = D1EBD2218B6F253475B66945 /* FXPulse.app */;
+			productType = "com.apple.product-type.application";
+		};
+		77BD685023B2D574455763EC /* FXPulseTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 768EA2965B077C6948AF929F /* Build configuration list for PBXNativeTarget "FXPulseTests" */;
+			buildPhases = (
+				CD6516AE2B56504E9310EE3D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ECF1D47F24DE1818D6AE40B6 /* PBXTargetDependency */,
+			);
+			name = FXPulseTests;
+			packageProductDependencies = (
+			);
+			productName = FXPulseTests;
+			productReference = 7CD1F3FD55ABB0BB6BB9A9F3 /* FXPulseTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1E332579F8A50DFF0FBF3C80 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0596CCCE4CDDB0BBDA1A3927 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					77BD685023B2D574455763EC = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1CF35F61DF9EDD85FB7E4BE1 /* Build configuration list for PBXProject "FXPulse" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6E47ABFAA886CB0A3792A8EA;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4562CD3C6896EA8A8BCA968F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0596CCCE4CDDB0BBDA1A3927 /* FXPulse */,
+				77BD685023B2D574455763EC /* FXPulseTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D741AB670B899CEF197DE2D8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				475134A6AA0BD73ACE985116 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A0E6D3AC4FBF81487312811 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				06ADFD0DB01A74104CA90114 /* FXPulseApp.swift in Sources */,
+				CA5181724BE96B93E16450F0 /* FintechTheme.swift in Sources */,
+				042FE0CA2D189B78D6416C4D /* Money.swift in Sources */,
+				3544ADE6131F8351C14886FD /* RatesService.swift in Sources */,
+				2F0B52255C0C842D6A5A5920 /* RatesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD6516AE2B56504E9310EE3D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				576D6128F01ECA9789AAF18E /* FXPulseTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ECF1D47F24DE1818D6AE40B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0596CCCE4CDDB0BBDA1A3927 /* FXPulse */;
+			targetProxy = 9E0B2198D00C27F601434C5B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3DD22EE62EBB8A6A82EB3D17 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.fxpulse;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		44092DB8D2ADE5D235879EC2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4723422D463EA044A1450BF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.FXPulseTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FXPulse.app/FXPulse";
+			};
+			name = Debug;
+		};
+		C758285B3EA30BD48C738145 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.fxpulse;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DE5F5FFEEF586E494B501F5B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.deepak.portfolio.FXPulseTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FXPulse.app/FXPulse";
+			};
+			name = Release;
+		};
+		E105FDD70D0F8A1CA1E87B8C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1CF35F61DF9EDD85FB7E4BE1 /* Build configuration list for PBXProject "FXPulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				44092DB8D2ADE5D235879EC2 /* Debug */,
+				E105FDD70D0F8A1CA1E87B8C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		598CF283BCFFBDC465C20D3F /* Build configuration list for PBXNativeTarget "FXPulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DD22EE62EBB8A6A82EB3D17 /* Debug */,
+				C758285B3EA30BD48C738145 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		768EA2965B077C6948AF929F /* Build configuration list for PBXNativeTarget "FXPulseTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4723422D463EA044A1450BF9 /* Debug */,
+				DE5F5FFEEF586E494B501F5B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1E332579F8A50DFF0FBF3C80 /* Project object */;
+}
